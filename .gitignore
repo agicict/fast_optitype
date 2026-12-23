@@ -1,0 +1,30 @@
+# Build artifacts
+*.o
+fast_optitype
+build_index
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Reference data fetched/generated locally via scripts/setup_reference.py (not committed to GitHub
+# to respect IPD-IMGT/HLA CC BY-ND licensing and GitHub 50 MB file size guidelines)
+data/*.fasta
+data/*.fa
+data/*.h5
+data/*.tsv
+data/*.bin
+
+# Output / temporary files
+out/
+results/
+*.bam
+*.sam
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*_result.tsv
+*_coverage_plot.pdf
+.DS_Store

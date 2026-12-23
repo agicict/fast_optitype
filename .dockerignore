@@ -1,0 +1,9 @@
+*.o
+fast_optitype
+build_index
+__pycache__/
+*.pyc
+.git/
+*.pdf
+*.tsv.tmp
+data/alleles.h5
